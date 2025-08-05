@@ -3,6 +3,6 @@ import { explainCode } from '../services/openaiService';
 
 export const useExplainCode = () => {
     return useMutation({
-        mutationFn: (code: string) => explainCode(code),
+        mutationFn: ({ code, options }: { code: string; options: any }) => explainCode(code, options),
     });
 };
